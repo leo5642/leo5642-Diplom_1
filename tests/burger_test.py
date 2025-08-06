@@ -66,8 +66,10 @@ class TestBooksCollector2:
         ing = Ingredient('SAUCE', ing1, price_ing1)
         burger.add_ingredient(ing)
 
-        sum = f"""(==== Булка ====)
-        = sauce Сацебели =
-        (==== Булка ====)
-        Price: 150")"""
-        assert name, ing1 in burger.get_receipt()
+        sum = """(==== Булка ====)
+= sauce Сацебели =
+(==== Булка ====)
+
+Price: 150"""
+
+        assert sum == burger.get_receipt()
